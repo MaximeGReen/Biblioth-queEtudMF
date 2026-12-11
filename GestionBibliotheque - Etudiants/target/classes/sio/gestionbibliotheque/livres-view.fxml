@@ -1,0 +1,79 @@
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Button?>
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="sio.gestionbibliotheque.controllers.LivreController"
+      spacing="20"
+      styleClass="conteneur">
+
+    <Label text="Gestion des livres"
+           styleClass="titre-section"/>
+
+    <TableView fx:id="tvLivres" >
+
+        <columns>
+
+            <TableColumn fx:id="tcId"
+                         text="Id"/>
+
+            <TableColumn fx:id="tcTitre"
+                         text="Titre"/>
+
+            <TableColumn fx:id="tcAnnee"
+                         text="Année"/>
+
+            <TableColumn fx:id="tcAuteur"
+                         text="Auteur"/>
+
+            <TableColumn fx:id="tcCategorie"
+                         text="Catégorie"/>
+
+        </columns>
+
+    </TableView>
+
+    <Label text="Ajouter un livre"
+           styleClass="titre-formulaire"/>
+
+    <GridPane hgap="10"
+              vgap="10">
+
+        <Label text="Titre"/>
+        <TextField fx:id="txtTitre"
+                   GridPane.columnIndex="1"/>
+
+        <Label text="Année"
+               GridPane.rowIndex="1"/>
+
+        <TextField fx:id="txtAnnee"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="1"/>
+
+        <Label text="Auteur"
+               GridPane.rowIndex="2"/>
+
+        <ComboBox fx:id="cboAuteurs"
+                  GridPane.columnIndex="1"
+                  GridPane.rowIndex="2"/>
+
+        <Label text="Catégorie"
+               GridPane.rowIndex="3"/>
+
+        <ComboBox fx:id="cboCategories"
+                  GridPane.columnIndex="1"
+                  GridPane.rowIndex="3"/>
+
+    </GridPane>
+
+    <Button text="Ajouter"
+            onAction="#ajouterLivre"
+            styleClass="bouton-principal"/>
+
+    <Label fx:id="lblMessage"/>
+
+</VBox>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+
+<VBox xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      spacing="25"
+      styleClass="conteneur"
+      fx:controller="sio.gestionbibliotheque.controllers.StatistiquesController">
+    <padding>
+        <Insets top="30" right="30" bottom="30" left="30"/>
+    </padding>
+
+    <VBox spacing="5">
+        <Label text="Tableau de bord"
+               styleClass="dashboard-title"/>
+
+        <Label text="Vue générale de votre activité"
+               styleClass="dashboard-subtitle"/>
+    </VBox>
+
+    <HBox spacing="20" alignment="CENTER">
+        <!-- CARD 1 -->
+        <VBox spacing="15"
+              styleClass="stat-card" minWidth="150"
+              HBox.hgrow="ALWAYS">
+            <Label text="📖"
+                   styleClass="stat-icon icon-blue"/>
+            <Label text="Livres"
+                   styleClass="stat-label"/>
+            <Label fx:id="lblNbLivres"
+                   text="1 284"
+                   styleClass="stat-value"/>
+        </VBox>
+
+        <!-- CARD 2 -->
+        <VBox spacing="15" minWidth="250"
+              styleClass="stat-card"
+              HBox.hgrow="ALWAYS">
+            <Label text="📚"
+                   styleClass="stat-icon icon-purple"/>
+            <Label text="Nombre d'emprunts par étudiant"
+                   styleClass="stat-label"/>
+
+            <TableView fx:id="tvNbEmpruntsParEtudiant" prefHeight="180" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="tcNomEtudiant" text="Nom"/>
+                    <TableColumn fx:id="tcNbEmprunts" text="Nombre d'emprunts"/>
+                </columns>
+            </TableView>
+        </VBox>
+    </HBox>
+</VBox>

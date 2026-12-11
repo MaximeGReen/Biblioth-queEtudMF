@@ -1,0 +1,270 @@
+/*.root {*/
+
+/*    -fx-font-family: "Segoe UI";*/
+/*    -fx-background-color: #f4f6f9;*/
+/*}*/
+
+/*.header {*/
+
+/*    -fx-background-color: #1c2833;*/
+/*    -fx-padding: 20;*/
+/*}*/
+
+/*.titre-principal {*/
+
+/*    -fx-font-size: 24;*/
+/*    -fx-text-fill: white;*/
+/*    -fx-font-weight: bold;*/
+/*}*/
+
+/*.menu {*/
+
+/*    -fx-background-color: #273746;*/
+/*    -fx-padding: 15;*/
+/*    -fx-pref-width: 250;*/
+/*}*/
+
+/*.menu .button {*/
+
+/*    -fx-background-color: transparent;*/
+/*    -fx-text-fill: white;*/
+/*    -fx-alignment: center-left;*/
+/*    -fx-font-size: 14;*/
+/*    -fx-padding: 12;*/
+/*}*/
+
+/*.menu .button:hover {*/
+
+/*    -fx-background-color: #3498db;*/
+/*    -fx-background-radius: 5;*/
+/*}*/
+
+/*.conteneur {*/
+
+/*    -fx-padding: 25;*/
+/*    -fx-background-color: white;*/
+/*}*/
+
+/*.titre-section {*/
+
+/*    -fx-font-size: 20;*/
+/*    -fx-font-weight: bold;*/
+/*    -fx-text-fill: #2c3e50;*/
+/*}*/
+
+/*.titre-formulaire {*/
+
+/*    -fx-font-size: 16;*/
+/*    -fx-font-weight: bold;*/
+/*}*/
+
+/*.bouton-principal {*/
+
+/*    -fx-background-color: #2e86c1;*/
+/*    -fx-text-fill: white;*/
+/*    -fx-font-weight: bold;*/
+/*    -fx-padding: 10;*/
+/*}*/
+
+/*.bouton-principal:hover {*/
+
+/*    -fx-background-color: #21618c;*/
+/*}*/
+
+/*.table-view {*/
+
+/*    -fx-border-color: #d5d8dc;*/
+/*}*/
+
+/*.table-view .column-header {*/
+
+/*    -fx-background-color: #3498db;*/
+/*}*/
+
+/*.table-view .column-header .label {*/
+
+/*    -fx-text-fill: white;*/
+/*    -fx-font-weight: bold;*/
+/*}*/
+
+/*.text-field,*/
+/*.combo-box {*/
+
+/*    -fx-pref-width: 300;*/
+/*}*/
+
+
+
+/* =======================================================
+   STYLE GENERAL
+   ======================================================= */
+
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #f4f6f9;
+}
+
+/* =======================================================
+   HEADER
+   ======================================================= */
+
+.header {
+    -fx-background-color: #1f3c5a;
+    -fx-padding: 20;
+    -fx-alignment: center-left;
+}
+
+.titre-principal {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+/* =======================================================
+   MENU LATERAL
+   ======================================================= */
+
+.menu {
+    -fx-background-color: #2c3e50;
+    -fx-padding: 20;
+    -fx-pref-width: 250;
+}
+
+.menu .button {
+    -fx-pref-width: 210;
+    -fx-background-color: #34495e;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 12;
+    -fx-cursor: hand;
+}
+
+.menu .button:hover {
+    -fx-background-color: #3498db;
+}
+
+.menu .button:pressed {
+    -fx-background-color: #2980b9;
+}
+
+/* =======================================================
+   CONTENU CENTRAL
+   ======================================================= */
+
+.conteneur {
+    -fx-padding: 20;
+    -fx-background-color: white;
+}
+
+.titre-section {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f3c5a;
+}
+
+.titre-formulaire {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #34495e;
+}
+
+/* =======================================================
+   TABLEVIEW
+   ======================================================= */
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #d6d6d6;
+    -fx-border-width: 1;
+}
+
+/* En-tête */
+
+.table-view .column-header-background {
+    -fx-background-color: #3498db;
+}
+
+.table-view .column-header {
+    -fx-background-color: #3498db;
+    -fx-border-color: transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+/* Supprime l'effet gris à droite */
+
+.table-view .filler {
+    -fx-background-color: #3498db;
+}
+
+/* Lignes */
+
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: #eeeeee;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f8fafc;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #3498db;
+}
+
+.table-row-cell:selected .text {
+    -fx-fill: white;
+}
+
+/* =======================================================
+   CHAMPS DE SAISIE
+   ======================================================= */
+
+.text-field,
+.combo-box {
+    -fx-pref-width: 250;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+    -fx-border-color: #cccccc;
+    -fx-padding: 5;
+}
+
+.text-field:focused,
+.combo-box:focused {
+    -fx-border-color: #3498db;
+}
+
+/* =======================================================
+   BOUTONS
+   ======================================================= */
+
+.bouton-principal {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20 10 20;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.bouton-principal:hover {
+    -fx-background-color: #2ecc71;
+}
+
+.bouton-principal:pressed {
+    -fx-background-color: #219150;
+}
+
+/* =======================================================
+   LABEL MESSAGE
+   ======================================================= */
+
+#lblMessage {
+    -fx-font-weight: bold;
+    -fx-text-fill: #27ae60;
+}
